@@ -1,0 +1,5 @@
+dotenv
+numpy
+pydantic
+pillow
+aiohttp>=3.9
